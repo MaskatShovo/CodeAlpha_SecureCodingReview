@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>{{ title }}</title></head>
+<body><main><h1>{{ title }}</h1><p>Local CodeAlpha review demonstration. Use an account you provisioned.</p>
+<form method="post" action="{{ action }}">
+<input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+<p><label>Username <input name="username" maxlength="80" required autocomplete="username"></label></p>
+<p><label>Password <input type="password" name="password" maxlength="256" required autocomplete="current-password"></label></p>
+<button type="submit">Sign in</button></form></main></body></html>

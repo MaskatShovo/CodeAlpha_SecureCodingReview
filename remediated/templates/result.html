@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Review demonstration result</title></head>
+<body><main><h1>{{ message }}</h1>{% if username %}<p>Logged in as: {{ username }}</p>{% endif %}
+<p><a href="/">Return to sign in</a></p>
+{% if session.get('username') %}<form method="post" action="/logout"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button type="submit">Sign out</button></form>{% endif %}
+</main></body></html>

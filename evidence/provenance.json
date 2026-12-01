@@ -1,0 +1,90 @@
+{
+  "revision": "2aa4cc14f251e4a780e94e200aed6b36a5b15c21",
+  "normalization": "Local snapshot uses CRLF; compare remote source after CRLF to LF normalization. Original snapshot is preserved.",
+  "checks": [
+    {
+      "path": "LICENSE.md",
+      "manifest_hash_matches": true,
+      "remote_lf_normalized_matches": true,
+      "remote_sha256": "f3e0249f489c8823e83c5f6e4a65795e624ef9024381722f21592134dcab611f"
+    },
+    {
+      "path": "dockerized_labs/sql_injection_lab/app.py",
+      "manifest_hash_matches": true,
+      "remote_lf_normalized_matches": true,
+      "remote_sha256": "9a58b6da6a7c8e52ccccf70bde96e84b2ff71eb63a69dfea3be11c40c8e5fd5a"
+    },
+    {
+      "path": "dockerized_labs/sql_injection_lab/requirements.txt",
+      "manifest_hash_matches": true,
+      "remote_lf_normalized_matches": true,
+      "remote_sha256": "da4a377e9d6d34dd9f98229f32ab310274326453691001ae1acdd84309c0a554"
+    },
+    {
+      "path": "dockerized_labs/broken_access_lab/main.py",
+      "manifest_hash_matches": true,
+      "remote_lf_normalized_matches": true,
+      "remote_sha256": "1d407ba3f34b936a1a2efba2869dc2344fbffdb0d9a893fd3de1e7fa54446cab"
+    },
+    {
+      "path": "dockerized_labs/broken_access_lab/requirements.txt",
+      "manifest_hash_matches": true,
+      "remote_lf_normalized_matches": true,
+      "remote_sha256": "e3c60303bf84e09b66de77e6935a17e75fa4702ec4467ada76837a623afba440"
+    },
+    {
+      "path": "dockerized_labs/sql_injection_lab/templates/base.html",
+      "manifest_hash_matches": true,
+      "remote_lf_normalized_matches": true,
+      "remote_sha256": "47e1f8a9525fe8625027865848818eae10f0c00dc74808e9685e6b04c44f8c76"
+    },
+    {
+      "path": "dockerized_labs/sql_injection_lab/templates/index.html",
+      "manifest_hash_matches": true,
+      "remote_lf_normalized_matches": true,
+      "remote_sha256": "e4844e3d718cf26d19948706f1758a958646dcd4231c322fa671ec6351ed115e"
+    },
+    {
+      "path": "dockerized_labs/sql_injection_lab/templates/lab.html",
+      "manifest_hash_matches": true,
+      "remote_lf_normalized_matches": true,
+      "remote_sha256": "07ec3ea53df0abc90019b38f5441cd3995362a326e9d95a2f5b8f7275c1b8f37"
+    },
+    {
+      "path": "dockerized_labs/sql_injection_lab/templates/secure-fix.html",
+      "manifest_hash_matches": true,
+      "remote_lf_normalized_matches": true,
+      "remote_sha256": "3e2d510436638e0045891ca65996eb055b69c4bd8c4ba8a4944591d403c687cf"
+    },
+    {
+      "path": "dockerized_labs/broken_access_lab/templates/base.html",
+      "manifest_hash_matches": true,
+      "remote_lf_normalized_matches": true,
+      "remote_sha256": "5dde84b322d70b3294cc41cd82f57823eb4755761fb1c81c5f70ffc5785b45b4"
+    },
+    {
+      "path": "dockerized_labs/broken_access_lab/templates/index.html",
+      "manifest_hash_matches": true,
+      "remote_lf_normalized_matches": true,
+      "remote_sha256": "88b687e0820c623e66f076aae5d5407668e4fd39a2195ba616050ac3041d482c"
+    },
+    {
+      "path": "dockerized_labs/broken_access_lab/templates/lab.html",
+      "manifest_hash_matches": true,
+      "remote_lf_normalized_matches": true,
+      "remote_sha256": "b30d640bab39b2d7c5993480d229ef9e96fc26b7cebbc55c85b1db5241ce2ff0"
+    },
+    {
+      "path": "dockerized_labs/broken_access_lab/templates/result.html",
+      "manifest_hash_matches": true,
+      "remote_lf_normalized_matches": true,
+      "remote_sha256": "aa3b729f7714cc08409c99b660fe7c713d0256a7f6097783f9331d99890e0653"
+    },
+    {
+      "path": "dockerized_labs/broken_access_lab/templates/secure-fix.html",
+      "manifest_hash_matches": true,
+      "remote_lf_normalized_matches": true,
+      "remote_sha256": "edd402966429e10770562c1a16b2ace40ef4e5b56ae5ed38e81e072fd985aae0"
+    }
+  ]
+}

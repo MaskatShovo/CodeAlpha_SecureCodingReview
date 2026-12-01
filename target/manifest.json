@@ -1,0 +1,64 @@
+{
+  "repository": "https://github.com/adeyosemanputra/pygoat",
+  "commit": "2aa4cc14f251e4a780e94e200aed6b36a5b15c21",
+  "license": "MIT; target/upstream/LICENSE.md",
+  "scope": "Two selected Flask labs; snapshot excludes database and full platform",
+  "files": [
+    {
+      "path": "LICENSE.md",
+      "sha256": "58c871418785fe189541f7dccca733b370bdb8dea35fcaba4ab5fdd5c415b281"
+    },
+    {
+      "path": "dockerized_labs/sql_injection_lab/app.py",
+      "sha256": "420c2b2b12b575957c985c1a301e6fa13508da77a27e141f38df6f94461d566b"
+    },
+    {
+      "path": "dockerized_labs/sql_injection_lab/requirements.txt",
+      "sha256": "c7bf8899092c817b23ef7d7758d6c16d56994d1a72400b2c8eec93b58119d4f8"
+    },
+    {
+      "path": "dockerized_labs/broken_access_lab/main.py",
+      "sha256": "ec066c20207d078610e64c23340648c75fca9ff0e96f2f1ecae6a3621868c2b9"
+    },
+    {
+      "path": "dockerized_labs/broken_access_lab/requirements.txt",
+      "sha256": "18b9e311fbf5215dddcf94cef00ad0be7a40ea51f3846fa87f61fc2a3b8544cc"
+    },
+    {
+      "path": "dockerized_labs/sql_injection_lab/templates/base.html",
+      "sha256": "8d1c84fb014bf445c88f22b943893ba3ee92791aa947dd69fed8399b486dd748"
+    },
+    {
+      "path": "dockerized_labs/sql_injection_lab/templates/index.html",
+      "sha256": "a52ec398bb3a9276961768bb8bf381a97cf4f1b056c90afdc238500e7ee1d596"
+    },
+    {
+      "path": "dockerized_labs/sql_injection_lab/templates/lab.html",
+      "sha256": "1e0882af2f92a1c3cb1a447f9abd4d6ddb98f9c55e2aa5dc39c68905bec1b756"
+    },
+    {
+      "path": "dockerized_labs/sql_injection_lab/templates/secure-fix.html",
+      "sha256": "5921faa4f3998f30f4008f23c3bf5294e1158b6fb16fe07512bd31302a265c65"
+    },
+    {
+      "path": "dockerized_labs/broken_access_lab/templates/base.html",
+      "sha256": "b5660c6ede23bc527d5798ab3d20a2085d7f527366a5d02323f5c993a73c2c24"
+    },
+    {
+      "path": "dockerized_labs/broken_access_lab/templates/index.html",
+      "sha256": "ab847d867daa7bf0256165c0cf17c95ea48314f403e06dbd9c676408ce64f1c9"
+    },
+    {
+      "path": "dockerized_labs/broken_access_lab/templates/lab.html",
+      "sha256": "b96ed4243c26e3e3da48e6fcb80a4454c017bd0e2462a3af6714a92f34771eed"
+    },
+    {
+      "path": "dockerized_labs/broken_access_lab/templates/result.html",
+      "sha256": "9d3a6d9df9733c0152ba9c213987eea349a0adaa841de083bf9ec10a807c905d"
+    },
+    {
+      "path": "dockerized_labs/broken_access_lab/templates/secure-fix.html",
+      "sha256": "1ff5948df5aab3beefa9f8b3601f7e7b90b85f58ed2793f2fb14ca9371eca7a3"
+    }
+  ]
+}

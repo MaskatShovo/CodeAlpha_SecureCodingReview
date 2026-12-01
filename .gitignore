@@ -1,0 +1,15 @@
+.venv/
+.venv*/
+runtime/
+*.db
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+output/
+!output/pdf/
+!output/pdf/*.pdf
+tmp/
+*.pcap
+*.pcapng

@@ -1,0 +1,93 @@
+Traceback (most recent call last):
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\scripts\check_baseline.py", line 32, in sql_checks
+    invalid = client.post("/lab", data={"username": "admin", "password": "wrong"})
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\werkzeug\test.py", line 1171, in post
+    return self.open(*args, **kw)
+           ~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\flask\testing.py", line 235, in open
+    response = super().open(
+        request,
+        buffered=buffered,
+        follow_redirects=follow_redirects,
+    )
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\werkzeug\test.py", line 1120, in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\werkzeug\test.py", line 992, in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\werkzeug\test.py", line 1268, in run_wsgi_app
+    app_rv = app(environ, start_response)
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\flask\app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\flask\app.py", line 1514, in wsgi_app
+    response = self.handle_exception(e)
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\target\upstream\dockerized_labs\sql_injection_lab\app.py", line 63, in lab
+    return render_template(
+        "lab.html",
+        error="Invalid username or password",
+        sql_query=sql_query,
+    )
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\flask\templating.py", line 66, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\.venv\Lib\site-packages\flask\templating.py", line 100, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: lab.html
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\maska\AppData\Local\Programs\Python\Python313\Lib\shutil.py", line 625, in _rmtree_unsafe
+    os.unlink(fullname)
+    ~~~~~~~~~^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\maska\\AppData\\Local\\Temp\\tmpvss_r1v9\\database.db'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\scripts\check_baseline.py", line 66, in <module>
+    result = {"lab": args.lab, "checks": sql_checks() if args.lab == "sql" else access_checks(),
+                                         ~~~~~~~~~~^^
+  File "D:\CodeAlpha_Internship\CodeAlpha_SecureCodingReview\scripts\check_baseline.py", line 25, in sql_checks
+    with tempfile.TemporaryDirectory() as directory:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\maska\AppData\Local\Programs\Python\Python313\Lib\tempfile.py", line 946, in __exit__
+    self.cleanup()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\maska\AppData\Local\Programs\Python\Python313\Lib\tempfile.py", line 950, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maska\AppData\Local\Programs\Python\Python313\Lib\tempfile.py", line 930, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maska\AppData\Local\Programs\Python\Python313\Lib\shutil.py", line 790, in rmtree
+    return _rmtree_unsafe(path, onexc)
+  File "C:\Users\maska\AppData\Local\Programs\Python\Python313\Lib\shutil.py", line 629, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maska\AppData\Local\Programs\Python\Python313\Lib\tempfile.py", line 905, in onexc
+    _os.unlink(path)
+    ~~~~~~~~~~^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\maska\\AppData\\Local\\Temp\\tmpvss_r1v9\\database.db'
